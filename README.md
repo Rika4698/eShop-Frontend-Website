@@ -514,6 +514,8 @@ eShop-Frontend-Website/
 
 The platform is backed by a PostgreSQL database managed via Prisma ORM with **14 models** (`User`, `Admin`, `Customer`, `Vendor`, `Category`, `Product`, `RecentProductView`, `Follow`, `Order`, `OrderDetail`, `Coupon`, `CustomerCoupon`, `Review`, `ReviewReply`) and **4 enums** (`UserRole`, `UserStatus`, `PaymentStatus`, `DiscountStatus`).
 
+![EShop Entity Relationship Diagram](./docs/eshop-erd.png)
+
 ## 📄 Pages Overview
 
 ### Public Pages
