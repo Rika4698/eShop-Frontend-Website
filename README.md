@@ -510,6 +510,10 @@ eShop-Frontend-Website/
 - Vendor follower list
 ---
 
+## 🗄️ Database & Entity Relationship Diagram
+
+The platform is backed by a PostgreSQL database managed via Prisma ORM with **14 models** (`User`, `Admin`, `Customer`, `Vendor`, `Category`, `Product`, `RecentProductView`, `Follow`, `Order`, `OrderDetail`, `Coupon`, `CustomerCoupon`, `Review`, `ReviewReply`) and **4 enums** (`UserRole`, `UserStatus`, `PaymentStatus`, `DiscountStatus`).
+
 ## 📄 Pages Overview
 
 ### Public Pages
