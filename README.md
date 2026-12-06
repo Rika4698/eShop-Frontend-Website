@@ -1,7 +1,7 @@
 # 🛍️ EShop - Modern E-Commerce Platform (Frontend)
 
 #### Welcome to EShop !
-A full-stack e-commerce platform built with **Next.js 16, TypeScript, Prisma, Redux Toolkit (RTK Query), PostgreSQL**. Features multi-vendor support, real-time inventory management, advanced product filtering, seamless payment integration and a bilingual **AI Shopping Assistant**.
+A full-stack e-commerce platform built with **Next.js 16, TypeScript, Prisma, Redux Toolkit (RTK Query), PostgreSQL**. Features multi-vendor support, real-time inventory management, advanced product filtering, seamless payment integration and a bilingual **AI EShop Assistant**.
 
 ## Frontend Live Link: https://eshop-frontend-website.vercel.app/
 
@@ -42,19 +42,26 @@ A full-stack e-commerce platform built with **Next.js 16, TypeScript, Prisma, Re
 - Manage platform content, including vendor shops and product categories.
 
 - Coupon management for order.
+
 - Checking review for vendor and customer.
+
 - Update profile and changing password.
 
 ### Vendor Features
 
 
 - Create and manage shop profiles.
-- Changing password for secure. 
+
+- Changing password for secure.
+
 - Product inventory management.
+
 - Create flash sell for product.
 
 - View order history. 
+
 - Respond to customer reviews.
+
 - Follower analytics.
 
 
@@ -74,6 +81,8 @@ A full-stack e-commerce platform built with **Next.js 16, TypeScript, Prisma, Re
 - View vendor reply.
 
 - Update profile and changing password.
+
+- 🤖 **24/7 AI EShop Assistant**: Real-time floating assistant (`EShop Assistant`) available across all public pages for product inquiries, flash sales, coupon queries, and store navigation.
 
 ---
 
