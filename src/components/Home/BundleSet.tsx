@@ -44,7 +44,7 @@ const BundleSet = () => {
       highlight: "Pasta",
       subtitle: "from Florence",
       description: "Non-GMO. Absolutely Natural! Authentic Italian taste in every bite.",
-      image: "https://i.ibb.co.com/N6znZk1N/Voiello-dried-pasta-on-the-supermarket-shelf.jpg",
+      image: "/supermarket.jpg",
       gradient: "from-yellow-500/40 to-amber-500/50",
       textColor: "text-yellow-800",
       size: "medium"
