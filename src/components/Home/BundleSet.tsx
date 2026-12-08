@@ -11,7 +11,7 @@ const BundleSet = () => {
       highlight: "Honey",
       subtitle: "From Farm Sellers",
       description: "100% natural honey and bee products expertly crafted to nourish your skin and boost your health.",
-      image: "https://i.ibb.co.com/8Ljxv2mh/Preview-today-big-free-glass-jar-with-wildflower-honey-mockup.jpg",
+      image: "/honey.jpg",
       gradient: "from-amber-500/40 to-yellow-500/60",
       textColor: "text-amber-700",
       size: "large"
@@ -22,7 +22,7 @@ const BundleSet = () => {
       highlight: "Kiwi",
       subtitle: "Jam",
       description: "For health conscious families. Spoon it on a crisp toast, roll in parathas, or just scoop it over vanilla ice.",
-      image: "https://i.ibb.co.com/ZPgqpFd/jar-jam-kiwi-wooden-table-natural-background-392895-383674.jpg",
+      image: "/kiwijam.jpg",
       gradient: "from-green-500/400 to-emerald-500/50",
       textColor: "text-green-700",
       size: "large"
@@ -33,7 +33,7 @@ const BundleSet = () => {
       highlight: "Set",
       subtitle: "",
       description: "Give a unique flavor to your food with our premium spice collection!",
-      image: "https://i.ibb.co.com/JwNfm4Nf/0d0f05a9-4756-46a8-9007-15a852397b4d.webp",
+      image: "/spicyset.webp",
       gradient: "from-red-500/30 to-orange-500/40",
       textColor: "text-red-700",
       size: "medium"
