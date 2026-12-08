@@ -16,7 +16,7 @@ const Support = () => {
          
           <div className="relative h-[400px] sm:h-[350px] md:h-[300px] lg:h-[350px]">
             <Image
-              src="https://i.ibb.co.com/xSVPNkmW/tastydaily-customersuppot.jpg"
+              src="/customersupport.jpg"
               alt="Customer Support"
               width={600} height={600}
               className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
