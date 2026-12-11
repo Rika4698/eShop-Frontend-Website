@@ -110,6 +110,7 @@ A full-stack e-commerce platform built with **Next.js 16, TypeScript, Prisma, Re
 - **Language**: TypeScript
 - **Styling**: TailwindCSS + Radix UI
 - **State Management**: Redux Toolkit + RTK Query
+- **AI & Chat**: Vercel AI SDK (`ai`), Next.js Route Handler Proxy (`/api/chat`)
 - **Notifications**: Sonner/React-Toastify
 - **Icons**: Lucide React + React-icons
 - **Image Upload**: Cloudinary
@@ -155,7 +156,10 @@ Create a `.env` file in the frontend root directory:
 
 ```env
 # Backend API URL
-NEXT_PUBLIC_API_URL=http://localhost:5000/api
+NEXT_PUBLIC_API_URL=http://localhost:5000/api/v1
+
+# Backend URL (used by Next.js Server Route /api/chat for AI proxy)
+BACKEND_URL=http://localhost:5000/api/v1
 
 # Frontend URL (for redirects)
 NEXT_PUBLIC_FRONTEND_URL=http://localhost:3000
