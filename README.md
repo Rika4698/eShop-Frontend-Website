@@ -84,6 +84,19 @@ A full-stack e-commerce platform built with **Next.js 16, TypeScript, Prisma, Re
 
 - 🤖 **24/7 AI EShop Assistant**: Real-time floating assistant (`EShop Assistant`) available across all public pages for product inquiries, flash sales, coupon queries, and store navigation.
 
+### 🤖 AI EShop Assistant
+
+- 💬 **Site-Wide Floating Assistant**: Accessible from every customer page via a persistent bottom-right floating action button (FAB).
+
+- ⚡ **Suggested Quick Queries**: One-tap quick actions for common queries (user roles, order tracking, categories, vendor onboarding).
+
+- 🌐 **Automatic Bilingual Support**: Understands and replies natively in both **Bengali (বাংলা)** and **English**.
+
+- 🔍 **Real-Time Store Grounding**: Real-time access to database inventory, prices, flash sale offers, coupons, reviews, and vendors.
+
+- ✨ **Fluid Framer Motion UX**: Spring transitions, auto-scroll message stream, pulse typing indicator, and responsive drawer UI for mobile/desktop.
+
+
 ---
 
 
