@@ -244,8 +244,11 @@ eShop-Frontend-Website/
 │  │  │  ├─ shop-page/
 │  │  │  │  └─ page.tsx
 │  │  │  ├─ HomeClient.tsx
-│  │  │  ├─ layout.tsx
+│  │  │  ├─ layout.tsx               # Injects <AIChatbot /> globally for public layout
 │  │  │  └─ page.tsx                 # Homepage
+│  │  ├─ api/
+│  │  │  └─ chat/
+│  │  │     └─ route.ts              # Next.js API proxy route for AI Chatbot
 │  │  ├─ (dashboardLayout)/          # Dashboard layout
 │  │  │  ├─ dashboard/
 │  │  │  │  ├─ admin/                # Admin dashboard
@@ -300,6 +303,8 @@ eShop-Frontend-Website/
 │  │  ├─ loading.tsx
 │  │  └─ not-found.tsx
 │  ├─ components/                       # All Components
+│  │  ├─ AI/
+│  │  │  └─ AIChatbot.tsx
 │  │  ├─ AllProducts/
 │  │  │  └─ NotProductFound.tsx
 │  │  ├─ CouponManagement/
@@ -459,6 +464,7 @@ eShop-Frontend-Website/
 ├─ README.md
 ├─ tailwind.config.ts                       # Tailwind configuration
 └─ tsconfig.json                            # TypeScript configuration
+
 
 
 ```
