@@ -8,6 +8,7 @@ import { parseISO, format, formatISO } from "date-fns";
 import { toast } from "sonner";
 import { ICoupon } from "@/types/modal";
 import { useUpdateCouponMutation } from "@/redux/features/coupon/couponApi";
+import { CloudCog } from "lucide-react";
 
 interface UpdateCouponModalProps {
   onClose: () => void;
@@ -23,9 +24,13 @@ const UpdateCoupon: React.FC<UpdateCouponModalProps> = ({
       code: singleCoupon?.code || "",
       discountStatus: singleCoupon?.discountStatus || "PERCENTAGE",
       discountValue: singleCoupon?.discountValue || 0,
-      endDate: formatISO(new Date(singleCoupon?.endDate || new Date()), {
-        representation: "date",
-      }),
+      // endDate: formatISO(new Date(singleCoupon?.endDate || new Date()), {
+      //   representation: "date",
+      // }),
+       endDate: format(
+        new Date(singleCoupon?.endDate || new Date()),
+        "yyyy-MM-dd"
+      ),
     },
   });
 
@@ -34,11 +39,16 @@ const UpdateCoupon: React.FC<UpdateCouponModalProps> = ({
   const onSubmit: SubmitHandler<FieldValues> = async (data) => {
     toast.loading("Updating coupon...");
 
-    const formattedDate = format(
-      parseISO(data.endDate),
-      "yyyy-MM-dd'T'23:59:59'Z'"
-    );
+//     const formattedDate = format(
+//   parseISO(data.endDate),
+//   "yyyy-MM-dd'T'23:59:59'Z'"
+// );
 
+    const formattedDate = new Date(
+  `${data.endDate}T23:59:59+06:00`
+).toISOString();
+
+// console.log(formattedDate);
     try {
       const couponInfo = {
         code: data.code,
@@ -58,6 +68,8 @@ const UpdateCoupon: React.FC<UpdateCouponModalProps> = ({
     } catch (error: any) {
       toast.dismiss();
       toast.error(error?.message || "Failed to update coupon");
+      console.log(error);
+
     }
   };
 
