@@ -541,6 +541,10 @@ eShop-Frontend-Website/
 
 - Vendor follower list
 
+### 9. EShop Assistant
+
+The platform includes an intelligent, context-aware shopping assistant named **EShop Assistant** that helps customers navigate products, check flash sales, learn store policies, and get immediate answers.
+
 ---
 
 ## 🗄️ Database & Entity Relationship Diagram
