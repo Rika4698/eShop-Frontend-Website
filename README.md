@@ -545,6 +545,11 @@ eShop-Frontend-Website/
 
 The platform includes an intelligent, context-aware shopping assistant named **EShop Assistant** that helps customers navigate products, check flash sales, learn store policies, and get immediate answers.
 
+#### 🌟 Key Capabilities
+- **24/7 Real-Time Customer Support**: Direct connection to live backend data (active products, stock, prices, discounts, flash sales, categories, vendor details, recent reviews, active coupons, and store statistics).
+- **Automatic Language Detection & Mirroring**: Converses naturally in both **Bengali (বাংলা)** and **English**. The assistant automatically detects user query language and responds in the same language.
+- **One-Click Quick Action Chips**: Offers pre-configured suggestions on initial load for instant answers without typing.
+- **Strict Store Grounding**: Anti-hallucination rules ensure the bot only recommends real inventory and authentic store policies.
 ---
 
 ## 🗄️ Database & Entity Relationship Diagram
